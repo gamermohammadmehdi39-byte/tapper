@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tapper</string>
+    <string name="a11y_description">Lets Tapper send tap gestures to the screen when you press its tap buttons.</string>
+</resources>
